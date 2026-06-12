@@ -1,0 +1,7 @@
+*.xlsx
+progress.json
+live_backup.xlsx
+backup_*.xlsx
+__pycache__/
+*.pyc
+page_debug.html
