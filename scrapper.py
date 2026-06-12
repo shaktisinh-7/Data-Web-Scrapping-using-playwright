@@ -82,7 +82,7 @@ async def scrape():
 
         for idx, url in enumerate(urls, 1):
 
-            if idx <= 700:
+            if idx <= start_idx:
                 continue
 
 
